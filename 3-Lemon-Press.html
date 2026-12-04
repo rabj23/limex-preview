@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LimeX — Lemon Press</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;font-family:Inter,system-ui,sans-serif}
+a{color:#0F3D24}a:hover{color:#082616}
+h1,h2,h3{font-family:'Space Grotesk',sans-serif}
+@keyframes blink{50%{opacity:.15}}
+@keyframes marq{to{transform:translateX(-50%)}}
+@keyframes kb{from{transform:scale(1.15)}to{transform:scale(1.02)}}
+@keyframes iris{from{clip-path:circle(0% at 60% 55%)}to{clip-path:circle(80% at 60% 55%)}}
+@keyframes up{from{transform:translateY(105%)}to{transform:none}}
+@keyframes fin{from{opacity:0}to{opacity:1}}
+@keyframes scan{0%{top:-10%}100%{top:110%}}
+@supports (animation-timeline: view()){.rv{animation:rvin linear both;animation-timeline:view();animation-range:entry 0% cover 30%}}
+@keyframes rvin{from{opacity:0;transform:translateY(50px) scale(.98)}to{opacity:1;transform:none}}
+input,textarea{font:inherit}
+</style>
+</head>
+<body>
+<div style="background:#FFE14D;color:#0F3D24">
+  <header style="max-width:1280px;margin:0 auto;padding:24px 40px;display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between">
+    <img src="assets/limex-wordmark-green.png" alt="LimeX" style="height:36px;width:auto">
+    <nav style="display:flex;flex-wrap:wrap;gap:6px;background:#0F3D24;border-radius:999px;padding:6px">
+      <a href="#" style="color:#0F3D24;background:#FFE14D;text-decoration:none;padding:10px 18px;border-radius:999px;font-weight:600;font-size:14px">Home</a>
+      <a href="#" style="color:#FFF6C9;text-decoration:none;padding:10px 18px;font-size:14px">Product</a>
+      <a href="#" style="color:#FFF6C9;text-decoration:none;padding:10px 18px;font-size:14px">Our story</a>
+      <a href="#" style="color:#FFF6C9;text-decoration:none;padding:10px 18px;font-size:14px">Where to buy</a>
+      <a href="#" style="color:#FFF6C9;text-decoration:none;padding:10px 18px;font-size:14px">Contact</a>
+    </nav>
+    <span style="font-size:13px;font-weight:600">EN</span>
+  </header>
+  <div style="background:#FFEB80;border-top:1px solid rgba(15,61,36,.18);border-bottom:1px solid rgba(15,61,36,.18)"><div style="max-width:1240px;margin:0 auto;padding:12px 40px;display:flex;flex-wrap:wrap;gap:12px 36px;justify-content:center;font-size:13px;color:#0F3D24"><span style="display:flex;gap:8px;align-items:center"><span style="color:#0F3D24;display:flex"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Tangy lemon + black salt</span><span style="display:flex;gap:8px;align-items:center"><span style="color:#0F3D24;display:flex"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>125 mg vitamin C</span><span style="display:flex;gap:8px;align-items:center"><span style="color:#0F3D24;display:flex"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>FSSAI licensed</span></div></div>
+
+  <section style="max-width:1280px;margin:0 auto;padding:40px 40px 70px;display:flex;flex-wrap:wrap;gap:48px;align-items:center">
+    <div style="flex:1 1 440px;min-width:0;display:flex;flex-direction:column;gap:26px">
+      <div style="display:flex;gap:10px;flex-wrap:wrap;font-size:13px;font-weight:600">
+        <span style="background:#0F3D24;color:#FFE14D;padding:8px 14px;border-radius:999px"><span style="animation:blink 1.4s infinite">●</span> <em>BOTTLING</em> live</span>
+        <span style="background:#FFF6C9;padding:8px 14px;border-radius:999px">● <em>250 mL</em> ready</span>
+      </div>
+      <h1 style="margin:0;font-size:104px;line-height:.88;font-weight:700;letter-spacing:-5px">
+        <span style="display:block;overflow:hidden"><span style="display:block;animation:up 1s cubic-bezier(.2,.7,.2,1) .2s both">Tangy.</span></span>
+        <span style="display:block;overflow:hidden"><span style="display:block;animation:up 1s cubic-bezier(.2,.7,.2,1) .35s both">Clear.</span></span>
+        <span style="display:block;overflow:hidden"><span style="display:block;animation:up 1s cubic-bezier(.2,.7,.2,1) .5s both;-webkit-text-stroke:2px #0F3D24;color:transparent">Still.</span></span>
+      </h1>
+      <p style="margin:0;font-size:19px;line-height:1.55;max-width:440px;animation:fin 1s ease 1s both">Tangy lemonade with a pinch of black salt — transparent, sweet, never fizzy. For your fridge, your café, your shelves.</p>
+      <div style="display:flex;gap:12px;flex-wrap:wrap;animation:fin 1s ease 1.2s both">
+        <a href="#" style="background:#0F3D24;color:#FFE14D;padding:18px 28px;border-radius:14px;font-weight:600;text-decoration:none">Order for business</a>
+        <a href="#" style="background:#FFF6C9;padding:18px 28px;border-radius:14px;font-weight:600;text-decoration:none">Find a stockist</a>
+      </div>
+    </div>
+
+    <div style="flex:1.3 1 560px;min-width:0">
+      <div style="position:relative;aspect-ratio:2.39/1;border-radius:18px;overflow:hidden;background:#06140C;box-shadow:0 30px 60px rgba(15,61,36,.35);animation:iris 1.8s cubic-bezier(.7,0,.2,1) .3s both">
+        <div style="position:absolute;top:0;left:0;right:0;bottom:0;animation:kb 14s ease-out both">
+          <video muted="" autoplay="" playsinline="" preload="auto" poster="assets/limex-hero-poster.jpg" style="width:100%;height:100%;object-fit:cover;object-position:66% 60%">
+            <source src="assets/limex-hero.webm" type="video/webm">
+            <source src="assets/limex-hero.mp4" type="video/mp4">
+          </video>
+        </div>
+        <div aria-hidden="true" style="position:absolute;top:0;left:0;right:0;bottom:0;background:radial-gradient(ellipse at 60% 55%,rgba(0,0,0,0) 45%,rgba(0,0,0,.5) 100%)"></div>
+        <div aria-hidden="true" style="position:absolute;left:0;right:0;height:60px;background:linear-gradient(rgba(255,225,77,0),rgba(255,225,77,.12),rgba(255,225,77,0));animation:scan 5s linear infinite"></div>
+        <div aria-hidden="true" style="position:absolute;top:16px;left:16px;width:28px;height:28px;border-top:2px solid #FFE14D;border-left:2px solid #FFE14D"></div>
+        <div aria-hidden="true" style="position:absolute;top:16px;right:16px;width:28px;height:28px;border-top:2px solid #FFE14D;border-right:2px solid #FFE14D"></div>
+        <div aria-hidden="true" style="position:absolute;bottom:16px;left:16px;width:28px;height:28px;border-bottom:2px solid #FFE14D;border-left:2px solid #FFE14D"></div>
+        <div aria-hidden="true" style="position:absolute;bottom:16px;right:16px;width:28px;height:28px;border-bottom:2px solid #FFE14D;border-right:2px solid #FFE14D"></div>
+        <div style="position:absolute;top:22px;left:56px;font-family:'Space Grotesk',monospace;font-size:12px;letter-spacing:2px;color:#FFE14D"><span style="color:#FF5A3C;animation:blink 1s infinite">●</span> REC · SCENE 02 · THE POUR</div>
+        <div style="position:absolute;top:22px;right:56px;font-family:'Space Grotesk',monospace;font-size:12px;letter-spacing:2px;color:#FFF6C9">24 FPS · 2.39:1</div>
+        <div style="position:absolute;bottom:22px;left:56px;font-size:11px;letter-spacing:1px;color:#FFF6C9">[placeholder clip · still-lemonade video coming]</div>
+        <div style="position:absolute;bottom:14px;right:52px;display:flex;gap:8px">
+          <button type="button" class="js-replay" hidden style="height:44px;padding:0 16px;border-radius:999px;border:none;background:#FFE14D;color:#0F3D24;font:inherit;font-weight:600;font-size:13px;cursor:pointer">↻ Replay</button>
+          <button type="button" aria-label="Toggle sound" class="js-sound" style="width:44px;height:44px;border-radius:50%;border:none;background:#FFE14D;color:#0F3D24;display:flex;align-items:center;justify-content:center;cursor:pointer">
+            <span class="ic-off"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4z"/><line x1="23" y1="9" x2="17" y2="15"/><line x1="17" y1="9" x2="23" y2="15"/></svg></span>
+            <span class="ic-on" hidden><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H2v6h4l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/><path d="M19 5a10 10 0 0 1 0 14"/></svg></span>
+          </button>
+        </div>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-top:14px"><div style="background:#fff;border-radius:12px;padding:14px 16px;box-shadow:0 1px 3px rgba(15,61,36,.12);text-align:center"><div style="font-family:'Space Grotesk',sans-serif;font-size:24px;font-weight:700">250 mL</div><div style="font-size:12px;color:#3E5A46">per bottle</div></div><div style="background:#fff;border-radius:12px;padding:14px 16px;box-shadow:0 1px 3px rgba(15,61,36,.12);text-align:center"><div style="font-family:'Space Grotesk',sans-serif;font-size:24px;font-weight:700">110</div><div style="font-size:12px;color:#3E5A46">kcal</div></div><div style="background:#fff;border-radius:12px;padding:14px 16px;box-shadow:0 1px 3px rgba(15,61,36,.12);text-align:center"><div style="font-family:'Space Grotesk',sans-serif;font-size:24px;font-weight:700">125 mg</div><div style="font-size:12px;color:#3E5A46">vitamin C</div></div><div style="background:#fff;border-radius:12px;padding:14px 16px;box-shadow:0 1px 3px rgba(15,61,36,.12);text-align:center"><div style="font-family:'Space Grotesk',sans-serif;font-size:24px;font-weight:700">+ more</div><div style="font-size:12px;color:#3E5A46">product sheet ↓</div></div></div>
+    </div>
+  </section>
+
+  <div style="background:#0F3D24;overflow:hidden;padding:22px 0">
+    <div style="display:flex;width:max-content;animation:marq 28s linear infinite;font-family:'Space Grotesk',sans-serif;font-size:42px;font-weight:700;color:transparent;-webkit-text-stroke:1.5px #FFE14D">
+      <span style="padding-right:40px;white-space:nowrap">PULP · POP · SIP · BLEND · BOTTLE · CHILL · PULP · POP · SIP · BLEND · BOTTLE · CHILL ·</span>
+      <span style="padding-right:40px;white-space:nowrap">PULP · POP · SIP · BLEND · BOTTLE · CHILL · PULP · POP · SIP · BLEND · BOTTLE · CHILL ·</span>
+    </div>
+  </div>
+
+  <section style="background:#FFF6C9;padding:100px 40px">
+    <div style="max-width:1200px;margin:0 auto;display:flex;flex-wrap:wrap;gap:56px;align-items:flex-start">
+      <div class="rv" style="flex:1 1 400px;min-width:0;height:520px;border-radius:24px;background:radial-gradient(ellipse at 50% 35%,#FFF6C9,#FFE14D 60%,#F5C62E);display:flex;align-items:center;justify-content:center;font-size:15px;font-weight:500">[Product photo — LimeX bottle]</div>
+      <div class="rv" style="flex:1 1 480px;min-width:0;display:flex;flex-direction:column;gap:22px">
+        <div style="font-size:13px;letter-spacing:3px;font-weight:600">PRODUCT SHEET</div>
+        <h2 style="margin:0;font-size:56px;line-height:1;letter-spacing:-2px">LimeX Still Lemonade</h2>
+        <p style="margin:0;font-size:17px;line-height:1.6;max-width:480px">Transparent, pale gold, sweet and tangy — with a pinch of black salt.</p>
+        <div style="background:#fff;border-radius:18px;padding:6px 22px">
+          <div style="display:flex;justify-content:space-between;padding:14px 0;border-bottom:1px solid #F1E7B5"><span>Net quantity</span><strong>250 mL</strong></div>
+          <div style="display:flex;justify-content:space-between;padding:14px 0;border-bottom:1px solid #F1E7B5"><span>Energy</span><strong>110 kcal</strong></div>
+          <div style="display:flex;justify-content:space-between;padding:14px 0"><span>EAN</span><strong>[barcode]</strong></div>
+        </div>
+        <div style="display:flex;gap:10px;flex-wrap:wrap;font-size:14px;font-weight:600">
+          <span style="border:1.5px solid #0F3D24;border-radius:999px;padding:10px 16px">Single</span>
+          <span style="background:#0F3D24;color:#FFE14D;border-radius:999px;padding:10px 16px">[6]-pack</span>
+          <span style="border:1.5px solid #0F3D24;border-radius:999px;padding:10px 16px">Case of [24]</span>
+        </div>
+        <a href="#" style="align-self:flex-start;background:#0F3D24;color:#FFE14D;padding:16px 26px;border-radius:14px;font-weight:600;text-decoration:none">Request wholesale price</a>
+      </div>
+    </div>
+  </section>
+
+  <section style="background:#0F3D24;color:#FFF6C9;padding:100px 40px">
+    <div style="max-width:1200px;margin:0 auto;display:flex;flex-direction:column;gap:44px">
+      <h2 class="rv" style="margin:0;font-size:56px;line-height:1;letter-spacing:-2px;color:#FFE14D">Built for <em style="font-weight:400">every</em> business buyer.</h2>
+      <div class="rv" style="display:flex;flex-wrap:wrap;gap:28px;align-items:flex-start">
+        <div style="flex:0 1 280px;min-width:0;display:flex;flex-direction:column;gap:6px">
+          <button type="button" data-tab="0" class="js-tab" style="text-align:left;padding:14px 16px;border-radius:12px;border:none;font:inherit;font-size:15px;cursor:pointer;background:#FFE14D;color:#0F3D24;display:flex;gap:10px;align-items:center"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.7s6 6.3 6 11.3a6 6 0 0 1-12 0c0-5 6-11.3 6-11.3z"/></svg>Cafés &amp; restaurants</button><button type="button" data-tab="1" class="js-tab" style="text-align:left;padding:14px 16px;border-radius:12px;border:none;font:inherit;font-size:15px;cursor:pointer;background:transparent;color:#FFF6C9;display:flex;gap:10px;align-items:center"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.7s6 6.3 6 11.3a6 6 0 0 1-12 0c0-5 6-11.3 6-11.3z"/></svg>Hotels</button><button type="button" data-tab="2" class="js-tab" style="text-align:left;padding:14px 16px;border-radius:12px;border:none;font:inherit;font-size:15px;cursor:pointer;background:transparent;color:#FFF6C9;display:flex;gap:10px;align-items:center"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.7s6 6.3 6 11.3a6 6 0 0 1-12 0c0-5 6-11.3 6-11.3z"/></svg>Shops &amp; delis</button><button type="button" data-tab="3" class="js-tab" style="text-align:left;padding:14px 16px;border-radius:12px;border:none;font:inherit;font-size:15px;cursor:pointer;background:transparent;color:#FFF6C9;display:flex;gap:10px;align-items:center"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.7s6 6.3 6 11.3a6 6 0 0 1-12 0c0-5 6-11.3 6-11.3z"/></svg>Distributors</button><button type="button" data-tab="4" class="js-tab" style="text-align:left;padding:14px 16px;border-radius:12px;border:none;font:inherit;font-size:15px;cursor:pointer;background:transparent;color:#FFF6C9;display:flex;gap:10px;align-items:center"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2.7s6 6.3 6 11.3a6 6 0 0 1-12 0c0-5 6-11.3 6-11.3z"/></svg>Events &amp; catering</button>
+        </div>
+        <div style="flex:999 1 480px;min-width:0;background:#FFF6C9;color:#0F3D24;border-radius:22px;padding:36px;display:flex;flex-direction:column;gap:16px">
+          <h3 style="margin:0;font-size:30px"><span class="js-ptitle">For cafés &amp; restaurants</span></h3>
+          <p style="margin:0;font-size:16px;line-height:1.6;max-width:560px"><span class="js-pdesc">A still lemonade your guests can see is real. Serve it by the bottle or pour it over ice.</span></p>
+          <div style="display:flex;flex-direction:column;gap:10px"><span class="js-points" style="display:contents"><div style="display:flex;gap:10px;align-items:center;font-size:15px"><span style="display:flex"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Case sizes of [24]</div><div style="display:flex;gap:10px;align-items:center;font-size:15px"><span style="display:flex"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Weekly delivery in [region]</div><div style="display:flex;gap:10px;align-items:center;font-size:15px"><span style="display:flex"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></span>Menu &amp; table materials</div></span></div>
+          <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:6px"><a href="#" style="background:#0F3D24;color:#FFE14D;padding:14px 22px;border-radius:999px;font-weight:600;text-decoration:none">Request price list</a><a href="#" style="padding:14px 8px;font-weight:600;text-decoration:none">Become a stockist →</a></div>
+        </div>
+      </div>
+      <h2 class="rv" style="margin:40px 0 0;font-size:44px;line-height:1.05;letter-spacing:-1.5px">From sign-up to first delivery in <em style="font-weight:400;color:#FFE14D">three steps</em>.</h2>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px"><div class="rv" style="border:1px solid #2C5E40;border-radius:20px;padding:28px;display:flex;flex-direction:column;gap:10px"><div style="width:44px;height:44px;border-radius:10px;background:#FFE14D;color:#0F3D24;display:flex;align-items:center;justify-content:center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg></div><div style="font-size:12px;letter-spacing:2px;color:#FFE14D;font-weight:700;margin-top:6px">STEP 01</div><h3 style="margin:0;font-size:22px">Register your business</h3><div style="line-height:1.6;color:#C9D9B8;font-size:15px">Company name and VAT number — we confirm you're a trade buyer.</div></div><div class="rv" style="border:1px solid #2C5E40;border-radius:20px;padding:28px;display:flex;flex-direction:column;gap:10px"><div style="width:44px;height:44px;border-radius:10px;background:#FFE14D;color:#0F3D24;display:flex;align-items:center;justify-content:center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></div><div style="font-size:12px;letter-spacing:2px;color:#FFE14D;font-weight:700;margin-top:6px">STEP 02</div><h3 style="margin:0;font-size:22px">Get approved &amp; see pricing</h3><div style="line-height:1.6;color:#C9D9B8;font-size:15px">Usually within [24 hours]. Case and pallet prices unlock.</div></div><div class="rv" style="border:1px solid #2C5E40;border-radius:20px;padding:28px;display:flex;flex-direction:column;gap:10px"><div style="width:44px;height:44px;border-radius:10px;background:#FFE14D;color:#0F3D24;display:flex;align-items:center;justify-content:center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 17h4V5H2v12h3"/><path d="M14 8h4l4 4v5h-3"/><circle cx="7.5" cy="17.5" r="2.5"/><circle cx="16.5" cy="17.5" r="2.5"/></svg></div><div style="font-size:12px;letter-spacing:2px;color:#FFE14D;font-weight:700;margin-top:6px">STEP 03</div><h3 style="margin:0;font-size:22px">Order &amp; receive</h3><div style="line-height:1.6;color:#C9D9B8;font-size:15px">Pick pack sizes, choose a delivery day, done.</div></div></div>
+      <div class="rv" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:18px;border-top:1px solid #2C5E40;padding-top:36px">
+        <div><div style="font-family:'Space Grotesk',sans-serif;font-size:34px;color:#FFE14D">[Month] 2026</div><div style="font-size:14px;color:#C9D9B8">Launch</div></div>
+        <div><div style="font-family:'Space Grotesk',sans-serif;font-size:34px;color:#FFE14D">[Q] 2026</div><div style="font-size:14px;color:#C9D9B8">First stockists</div></div>
+        <div><div style="font-family:'Space Grotesk',sans-serif;font-size:34px;color:#FFE14D">[Q] 2027</div><div style="font-size:14px;color:#C9D9B8">Horeca rollout</div></div>
+      </div>
+    </div>
+  </section>
+
+  <section style="padding:100px 40px">
+    <div style="max-width:1200px;margin:0 auto;display:flex;flex-wrap:wrap;gap:56px;align-items:flex-start">
+      <div class="rv" style="flex:1 1 420px;min-width:0"><div style="font-family:'Space Grotesk',sans-serif;font-size:190px;line-height:.82;font-weight:700;letter-spacing:-9px">HELLO</div><div style="margin-top:24px;display:flex;flex-direction:column;gap:8px;font-size:17px"><a href="#">limex.beverages@gmail.com</a><a href="#">WhatsApp +91 92658 11091</a></div></div>
+      <div class="rv" style="flex:1 1 420px;min-width:0;background:#0F3D24;color:#FFF6C9;border-radius:24px;padding:32px;display:flex;flex-direction:column;gap:16px">
+        <div style="font-family:'Space Grotesk',sans-serif;font-size:24px;color:#FFE14D">Business enquiry</div>
+        <label style="display:flex;flex-direction:column;gap:6px;font-size:13px">Name<input type="text" style="height:46px;border-radius:10px;border:1px solid #2C5E40;background:#14482B;color:#FFF6C9;padding:0 14px"></label>
+        <label style="display:flex;flex-direction:column;gap:6px;font-size:13px">Business name<input type="text" style="height:46px;border-radius:10px;border:1px solid #2C5E40;background:#14482B;color:#FFF6C9;padding:0 14px"></label>
+        <label style="display:flex;flex-direction:column;gap:6px;font-size:13px">Email<input type="email" style="height:46px;border-radius:10px;border:1px solid #2C5E40;background:#14482B;color:#FFF6C9;padding:0 14px"></label>
+        <label style="display:flex;flex-direction:column;gap:6px;font-size:13px">Message<textarea rows="3" style="border-radius:10px;border:1px solid #2C5E40;background:#14482B;color:#FFF6C9;padding:12px 14px"></textarea></label>
+        <button type="button" style="height:52px;border:none;border-radius:14px;background:#FFE14D;color:#0F3D24;font:inherit;font-weight:600;cursor:pointer">Send enquiry</button>
+      </div>
+    </div>
+  </section>
+
+  <section style="background:#FFE14D;padding:40px 40px 80px"><div class="rv" style="max-width:1160px;margin:0 auto;background:#FFFFFF;color:#0F3D24;border-radius:22px;padding:40px 44px;display:flex;flex-wrap:wrap;gap:24px;align-items:center;justify-content:space-between;box-shadow:0 1px 3px rgba(0,0,0,.08)">
+    <div><div style="font-family:'Space Grotesk',sans-serif;font-size:32px;font-weight:700;letter-spacing:-1px">Ready for your <em>first order</em>?</div><div style="font-size:15px;color:#3E5A46;margin-top:8px">Business account approved within [24 hours]. No minimum contract.</div></div>
+    <div style="display:flex;gap:12px;flex-wrap:wrap"><a href="#" style="background:#0F3D24;color:#FFE14D;padding:15px 24px;border-radius:999px;font-weight:600;text-decoration:none">Become a stockist →</a><a href="#" style="color:#0F3D24;padding:15px 10px;font-weight:600;text-decoration:none">Contact us</a></div>
+  </div></section>
+  <footer style="background:#FFE14D;color:#0F3D24;border-top:1px solid rgba(15,61,36,.2)"><div style="max-width:1160px;margin:0 auto;padding:56px 40px 28px;display:flex;flex-direction:column;gap:40px">
+    <div style="display:flex;flex-wrap:wrap;gap:40px;justify-content:space-between"><div style="max-width:280px;display:flex;flex-direction:column;gap:14px"><img src="assets/limex-wordmark-green.png" alt="LimeX" style="height:30px;width:auto;align-self:flex-start"><div style="font-size:14px;line-height:1.6;color:#3E5A46">Still lemonade. Pulp, pop, sip. Ahmedabad, India.</div></div>
+    <div style="flex:1 1 520px;display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:24px"><div style="display:flex;flex-direction:column;gap:10px"><div style="font-size:12px;font-weight:700;letter-spacing:2px">PRODUCT</div><a href="#" style="color:#3E5A46;text-decoration:none;font-size:14px">Still Lemonade</a><a href="#" style="color:#3E5A46;text-decoration:none;font-size:14px">Pack sizes</a><a href="#" style="color:#3E5A46;text-decoration:none;font-size:14px">Ingredients</a></div><div style="display:flex;flex-direction:column;gap:10px"><div style="font-size:12px;font-weight:700;letter-spacing:2px">BUSINESS</div><a href="#" style="color:#3E5A46;text-decoration:none;font-size:14px">Horeca</a><a href="#" style="color:#3E5A46;text-decoration:none;font-size:14px">Retail</a><a href="#" style="color:#3E5A46;text-decoration:none;font-size:14px">Distributors</a><a href="#" style="color:#3E5A46;text-decoration:none;font-size:14px">Wholesale prices</a></div><div style="display:flex;flex-direction:column;gap:10px"><div style="font-size:12px;font-weight:700;letter-spacing:2px">COMPANY</div><a href="#" style="color:#3E5A46;text-decoration:none;font-size:14px">Our story</a><a href="#" style="color:#3E5A46;text-decoration:none;font-size:14px">Where to buy</a><a href="#" style="color:#3E5A46;text-decoration:none;font-size:14px">Contact</a><a href="#" style="color:#3E5A46;text-decoration:none;font-size:14px">FAQ</a></div><div style="display:flex;flex-direction:column;gap:10px"><div style="font-size:12px;font-weight:700;letter-spacing:2px">FOLLOW</div><a href="#" style="color:#3E5A46;text-decoration:none;font-size:14px">Instagram</a><a href="#" style="color:#3E5A46;text-decoration:none;font-size:14px">LinkedIn</a><a href="#" style="color:#3E5A46;text-decoration:none;font-size:14px">WhatsApp</a></div></div></div>
+    <div style="display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;font-size:12px;color:#3E5A46;border-top:1px solid rgba(15,61,36,.2);padding-top:20px"><span>© 2026 LimeX · [Company reg. / VAT]</span><span>Privacy · Terms · Cookies</span></div>
+  </div></footer>
+</div>
+<script>
+(function(){
+  var v=document.querySelector('video'); if(!v) return;
+  var snd=document.querySelector('.js-sound'), rep=document.querySelector('.js-replay');
+  v.muted=true; var p=v.play(); if(p&&p.catch)p.catch(function(){});
+  function icons(){ if(!snd)return; snd.querySelector('.ic-off').hidden=!v.muted; snd.querySelector('.ic-on').hidden=v.muted; }
+  v.addEventListener('ended',function(){ if(rep) rep.hidden=false; });
+  if(snd) snd.addEventListener('click',function(){ v.muted=!v.muted; if(v.ended||v.paused){ if(v.ended)v.currentTime=0; v.play(); if(rep)rep.hidden=true; } icons(); });
+  if(rep) rep.addEventListener('click',function(){ v.currentTime=0; v.play(); rep.hidden=true; });
+  icons();
+})();
+</script>
+<script>
+(function(){
+  var D=[["For caf\u00e9s &amp; restaurants", "A still lemonade your guests can see is real. Serve it by the bottle or pour it over ice.", ["Case sizes of [24]", "Weekly delivery in [region]", "Menu &amp; table materials"]], ["For hotels", "Minibar, breakfast buffet and pool bar \u2014 one clear lemonade for every outlet.", ["Volume pricing per site", "Branded menu cards", "Account manager"]], ["For shops &amp; delis", "A premium, transparent bottle that sells itself from the fridge.", ["Shelf-ready trays", "[Margin] guidance", "POS posters &amp; shelf talkers"]], ["For distributors", "Regional partners wanted. Pallet pricing and launch support.", ["Pallet pricing", "Territory agreements", "Marketing support"]], ["For events &amp; catering", "Large orders for weddings, festivals and corporate events.", ["Bulk orders", "Flexible delivery", "[Sale-or-return option]"]]], tpl="<div style=\"display:flex;gap:10px;align-items:center;font-size:15px\"><span style=\"display:flex\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M20 6 9 17l-5-5\"/></svg></span>{{ p.text }}</div>";
+  var tabs=document.querySelectorAll('.js-tab');
+  tabs.forEach(function(b){ b.addEventListener('click',function(){
+    var n=+b.getAttribute('data-tab');
+    tabs.forEach(function(x,i){ x.style.background=i===n?'#FFE14D':'transparent'; x.style.color=i===n?'#0F3D24':'#FFF6C9'; });
+    var tmp=document.createElement('div');
+    document.querySelector('.js-ptitle').innerHTML=D[n][0]; document.querySelector('.js-pdesc').innerHTML=D[n][1];
+    document.querySelector('.js-points').innerHTML=D[n][2].map(function(x){return tpl.replace('{{ p.text }}',x);}).join('');
+  }); });
+})();
+</script>
+</body>
+</html>
